@@ -7,23 +7,25 @@
     <title>Poem Generator</title>
 </head>
 <body>
+   <div class="container"> 
     <header>
     <h1>Poem Generator</h1>
     </header>
     <main>
         <form>
-            <input type="text" placeholder="Enter the word you want to create a poem, e.g. Cat"/>  
-            <input type="submit"/>
+            <input type="text" placeholder="Enter the word you want to create a poem..." autofocus required autocomplete="off" class="instructions"/>  
+            <input type="submit" class="submit-button"/>
         </form>
-        <div>
+        <div class="poem">
             line 1
             <br/>
             line 2
         </div>
     </main>
     <footer>
-        This AI project was coded by <a href="https://github.com/jnmultidesign" target="_blank">Jessica Nájera</a> and is <a href="https://github.com/jnmultidesign/ai-generator" target="_blank">open-sourced on Github</a> and is <a href="https://project-poem-generato.netlify.app/" target="_blank"> hosted on Netlify</a>.
+        This AI project was coded by <a href="https://github.com/jnmultidesign" target="_blank">Jessica Nájera</a> and is <a href="https://github.com/jnmultidesign/ai-generator" target="_blank">open-sourced on Github</a> and is <a href="https://project-poem-generato.netlify.app/" target="_blank"> hosted on Netlify</a>
     </footer>
+   </div> 
     <script src="src/index.js"></script>
 </body>
 </html>
