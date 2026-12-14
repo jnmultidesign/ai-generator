@@ -19,7 +19,11 @@ let prompt = `User instructions: Generate a short poem in english about whats re
 let context = "You are a romantic poem expert that likes to write short poems. Generate a 4 line poem in basic HTML. Make sure to follow the user instructions, and sign at the end of the poem with SheCodes AI using a <strong> value and on a separate line.";
 let apiUrl = `https://api.shecodes.io/ai/v1/generate?prompt=${prompt}&context=${context}&key=${apiKey}`;
 
-console.log("Genrating poem");
+let poemElement = document.querySelector("#poem");
+poemElement.classList.remove("hidden");
+poemElement.innerHTML = `<div class="#generating">Generating poem about ${instructionsInput.value}`;
+
+console.log("Generating poem");
 console.log(`Prompt: ${prompt}`);
 console.log(`Context: ${context}`);
 

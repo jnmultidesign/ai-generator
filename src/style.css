@@ -27,13 +27,27 @@ h1 {
     margin: 0;
 }
 
-form {
+.form-container {
     padding: 32px;
     background-color: white;
     border-radius: 10px;
-    display:flex;
     margin-bottom: 30px;
     box-shadow: 0 20px 50px -20px rgba(76, 29, 149, 0.35);
+}
+
+form {
+
+    display:flex;
+
+}
+
+.hint {
+    line-height: 1.5;
+    margin-top: 4px;
+    font-size: 12px;
+    padding-left: 8px;
+    opacity: 50%;
+    font-style: italic;
 }
 
 .instructions {
@@ -78,6 +92,10 @@ form {
     box-shadow: 0 20px 50px -20px rgba(76, 29, 149, 0.35);
 }
 
+.hidden {
+    display: none;
+}
+
 .poem strong {
     color: purple;
 }
@@ -86,4 +104,14 @@ footer {
     text-align: center;
     font-size: 13px;
     margin-top: 30px;
+}
+
+.generating {
+  animation: blinker 1s linear infinite;
+}
+
+@keyframes blinker {
+  50% {
+    opacity: 0;
+  }
 }
