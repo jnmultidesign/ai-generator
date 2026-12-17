@@ -16,12 +16,14 @@
     <main>
         <div class="form-container">
         <form id="poem-generator-form">
-            <input type="text" placeholder="Enter the topic of an English poem" autofocus required autocomplete="off" class="instructions" id="user-instructions"/>  
+            <div class="instructions-container">
+            <input type="text" placeholder="Enter the topic of an English poem" autofocus required autocomplete="off" class="instructions" id="user-instructions"/>
+            <div class="hint">i.e. Flower, Cat, Sky...</div>
+            </div>
             <input type="submit" class="submit-button" value="Submit"/>
         </form>
-        <div class="hint">i.e. Flower, Cat, Sky...</div>
         </div>
-        <div class="poem hidden generating" id="poem"></div>
+        <div class="poem hidden" id="poem"></div>
     </main>
     <footer>
         This AI project was coded by <a href="https://github.com/jnmultidesign" target="_blank">Jessica Nájera</a> and is <a href="https://github.com/jnmultidesign/ai-generator" target="_blank">open-sourced on Github</a> and is <a href="https://project-poem-generato.netlify.app/" target="_blank"> hosted on Netlify</a>

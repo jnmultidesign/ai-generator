@@ -21,7 +21,7 @@ let apiUrl = `https://api.shecodes.io/ai/v1/generate?prompt=${prompt}&context=${
 
 let poemElement = document.querySelector("#poem");
 poemElement.classList.remove("hidden");
-poemElement.innerHTML = `<div class="#generating">Generating poem about ${instructionsInput.value}`;
+poemElement.innerHTML = `<span class="generating">Generating poem about ${instructionsInput.value}</span>`;
 
 console.log("Generating poem");
 console.log(`Prompt: ${prompt}`);

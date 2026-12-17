@@ -4,12 +4,17 @@ body {
     font-family: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
+* {
+    box-sizing: border-box;
+}
+
 a {
     color: #7c3aed;
     font-weight: 700;
 }
 
 .container {
+    width: calc(100% - 32px);
     margin: 120px auto;
     max-width: 600px;
 }
@@ -36,9 +41,14 @@ h1 {
 }
 
 form {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
 
-    display:flex;
-
+.instructions-container {
+    min-width: 0;
+    flex: 1;
 }
 
 .hint {
@@ -56,10 +66,9 @@ form {
     background: #F9F5FF;
     border: 1.5px solid #e6dbfb;
     border-radius: 12px;
-    width: 80%;
+    width: 100%;
     font-size: 16px;
     line-height: 20px;
-
 }
 
 .instructions:focus-visible {
@@ -70,9 +79,8 @@ form {
 .submit-button {
     font-weight: 700;
     font-size: 16px;
-    width: 150px;
+    min-width: 150px;
     padding: 0.9rem 1.5rem;
-    margin-left: 16px;
     color: #fff;
     background: #7c3aed ;
     border: none;
@@ -97,7 +105,7 @@ form {
 }
 
 .poem strong {
-    color: purple;
+    color: #7c3aed;
 }
 
 footer {
@@ -114,4 +122,33 @@ footer {
   50% {
     opacity: 0;
   }
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 48px auto;
+    }
+
+    h1 {
+        font-size: clamp(32px, 10vw, 44px);
+        line-height: 1.2;
+    }
+
+    .form-container {
+        padding: 20px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    .instructions-container,
+    .instructions,
+    .submit-button {
+        width: 100%;
+    }
+
+    .submit-button {
+        min-width: 0;
+    }
 }
